@@ -1,43 +1,29 @@
 {
-  "generatedAt": "2026-12-03T20:52:04.492Z",
+  "generatedAt": "2026-12-04T10:31:12.484Z",
   "sourceCount": 3,
   "keywordCount": 11,
   "errors": [],
   "items": [
     {
-      "title": "Data center da ByteDance enfrenta restrição dos EUA",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-03/data-center-da-bytedance-enfrenta-restricao-dos-eua-video",
-      "summary": "O data center da ByteDance no Ceará enfrenta um obstáculo, à medida que bancos reavaliam um empréstimo de US$ 1,2 bilhão, diante do controle de exportação dos EUA sobre chips de IA. Com Patricia Xavier. Produção de Gisele Fernandes. (Source: Bloomberg)",
-      "source": "Bloomberg Markets",
-      "publishedAt": "2026-12-03T17:07:42.000Z"
+      "title": "半導体製造装置、7〜9月世界販売45%増 3四半期連続で最高 - 日本経済新聞",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE40QW1qMjlwZ1RlVy15V0xCTUdBVXpPX3dWUHFZU0tRSmpWdGtYYWxETW5UZmItZmxrNWxkUHpYeGt4Y2kzUVpNZm4tMVFSSm5XVi1walBCNl8tM2JtcEtuYXY1YlJNUkZVVlh6TQ?oc=5",
+      "summary": "半導体製造装置、7〜9月世界販売45%増 3四半期連続で最高 日本経済新聞",
+      "source": "日本経済新聞（Google ニュース経由）",
+      "publishedAt": "2026-12-04T05:46:39.000Z"
     },
     {
-      "title": "キオクシア、岩手・北上工場そばに新用地取得へ 半導体事業拡大備え - 日本経済新聞",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1TckhKaHI2SXYxbEd0ZnlwZnVNOXpGNXpkZTBxUkR4bFV6N3Z4YnJELWpLYlhheHRoUEM0OFI1T1B5Y2ZTM3dwdC1tWXJuTHRYbjVndmhPTWMwX0VoQklaczVEWG9YZ2NuQTlrLQ?oc=5",
-      "summary": "キオクシア、岩手・北上工場そばに新用地取得へ 半導体事業拡大備え 日本経済新聞",
+      "title": "日経平均終値1665円安、6万円割れ 「オープンAI苦戦」で半導体売り - 日本経済新聞",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBXMGRNQ1ExSFhYenNsc2ttXzlDWFl4cTFLRk03SFVmSGl2NVNMaUZ6V0lkTGxmOHNYZ3l1QUM3REw5SnZMUnM0di1DUlVKUlRjNHdReTdWVm9HeWFRS1BPSkVlVHFrSDlhNzBlbw?oc=5",
+      "summary": "日経平均終値1665円安、6万円割れ 「オープンAI苦戦」で半導体売り 日本経済新聞",
       "source": "日本経済新聞（Google ニュース経由）",
-      "publishedAt": "2026-12-03T10:40:00.000Z"
+      "publishedAt": "2026-12-04T02:55:47.000Z"
     },
     {
-      "title": "古河電工が反発、Googleのデータセンター大型投資受け（3日の株式市場） - 日本経済新聞",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5sTGk3MWh3bDJyRXViWXdTUG5uank3MmhCanJBR1RsOGdVZzFaNDk3VUtIRzdnWnBYVVE2NlJ1VGNqME1XdXBialRwMVZTQTNKeV9jX0Q4SGEtVHZ0RUdKV0xYX1c1cWhEMkhmUw?oc=5",
-      "summary": "古河電工が反発、Googleのデータセンター大型投資受け（3日の株式市場） 日本経済新聞",
+      "title": "キオクシアHD株が急伸 米半導体株高が波及、27年もメモリー逼迫か - 日本経済新聞",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBnOTJwdG9iTDd0eDNmX1IwNmMtdTVDSVRTUHlHMFlYUjhvWUZxZWdobFctSi1VUGZLcFRzU0prSnVlblZvVkQ2TmdJWU82TlJaR1hGOTNIcGQ5WFRHWGRaZnF6aDMyUFJaODFwSQ?oc=5",
+      "summary": "キオクシアHD株が急伸 米半導体株高が波及、27年もメモリー逼迫か 日本経済新聞",
       "source": "日本経済新聞（Google ニュース経由）",
-      "publishedAt": "2026-12-03T07:30:00.000Z"
-    },
-    {
-      "title": "古河電気工業株が一時11.9%高 グーグルのデータセンター大型投資受け - 日本経済新聞",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4zZkd2U25CVkxJTzBkZTdXeElBUkhnNlJxNjZZaHNITUR4cHd2TmxUdmVSUE5HNHNWOFJMUi1uZXluRFkxTC1mOEpXNzViTklkaGZTZGJ5MW0zX0xnczZRdUN1TkVEckNuYnF2Qg?oc=5",
-      "summary": "古河電気工業株が一時11.9%高 グーグルのデータセンター大型投資受け 日本経済新聞",
-      "source": "日本経済新聞（Google ニュース経由）",
-      "publishedAt": "2026-12-03T04:39:44.000Z"
-    },
-    {
-      "title": "東京電力が外部資本を過半受け入れ 原発除く事業新会社に、国は黄金株 - 日本経済新聞",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFByYlFtY3BNTDQyWUc1Y254allWQVV2dEg0WVN0SHp1ZEdDSENrNldtaXdtN29oWWhtMFc5cU1EN3VGWmFQVnpPMmRWS3E5ZXBOdFBLM2pJUlUzNmpIVW1RWFpHMDRhU18wREhMUQ?oc=5",
-      "summary": "東京電力が外部資本を過半受け入れ 原発除く事業新会社に、国は黄金株 日本経済新聞",
-      "source": "日本経済新聞（Google ニュース経由）",
-      "publishedAt": "2026-12-03T02:00:00.000Z"
+      "publishedAt": "2026-12-04T01:45:25.000Z"
     }
   ]
 }
