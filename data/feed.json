@@ -1,7 +1,29 @@
 {
-  "generatedAt": "2026-12-07T02:16:56.296Z",
+  "generatedAt": "2026-12-08T06:59:27.814Z",
   "sourceCount": 3,
   "keywordCount": 11,
   "errors": [],
-  "items": []
+  "items": [
+    {
+      "title": "日立、CESに「未来の社会インフラ」展示 電力網にフィジカルAI - 日本経済新聞",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBYUF85Z09Pb29fY1pyU2FYNldFUDBDWnZOZHhPbi1PSkRhbzhFZUNwaUVsTERXZzZ0MjdyWFBJNDJPSkZ5akZPOUJpLUYwQzFXUGRWaWRmYW03RFhYLUY4U2hwOVEwN0dibjMxWQ?oc=5",
+      "summary": "日立、CESに「未来の社会インフラ」展示 電力網にフィジカルAI 日本経済新聞",
+      "source": "日本経済新聞（Google ニュース経由）",
+      "publishedAt": "2026-12-08T05:29:08.000Z"
+    },
+    {
+      "title": "NVIDIA、半導体輸出条件を中国企業と事前協議 米中を仲介と幹部証言 - 日本経済新聞",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1LcU5BNWxKaFE0bDBuQm5NeG5NV1B6OEp4cjhjS1c3b0c0U1U3cmNRREZjRVVLaE5KWTQ5akU2TEpvREJpVFVqVnk4NW9CM0lEQmNzOXJveWozNlBKbzk3NG5YcnZMRllQWHpaYg?oc=5",
+      "summary": "NVIDIA、半導体輸出条件を中国企業と事前協議 米中を仲介と幹部証言 日本経済新聞",
+      "source": "日本経済新聞（Google ニュース経由）",
+      "publishedAt": "2026-12-08T03:21:01.000Z"
+    },
+    {
+      "title": "日経平均、米NVIDIA株安でAI・半導体に重荷（先読み株式相場） - 日本経済新聞",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1CRm1LVjhRMDlEYno1UGFBY3JMd2hrX2hlSWVrcGZtNjZiZ0xxSU9SZVBMVmVOSk5MUXVkVEYybkJWbVpYMFY2cG1GMEo5ZExRX0ZWVzNVNGhLR1ZNVXdFSGtqM3Rra3BUNXVYWA?oc=5",
+      "summary": "日経平均、米NVIDIA株安でAI・半導体に重荷（先読み株式相場） 日本経済新聞",
+      "source": "日本経済新聞（Google ニュース経由）",
+      "publishedAt": "2026-12-07T22:30:00.000Z"
+    }
+  ]
 }
