@@ -1,29 +1,20 @@
 {
-  "generatedAt": "2026-12-10T09:12:49.022Z",
+  "generatedAt": "2026-12-11T10:47:08.030Z",
   "sourceCount": 3,
   "keywordCount": 11,
-  "errors": [],
+  "errors": [
+    {
+      "source": "日本経済新聞（Google ニュース経由）",
+      "message": "HTTP 429"
+    }
+  ],
   "items": [
     {
-      "title": "Nasdaq 100 Futures Slide as Nscale’s Cash Crunch Hits Sentiment",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-10/nasdaq-100-futures-fall-as-nscale-s-cash-crunch-hits-sentiment",
-      "summary": "US stock futures tumbled on renewed jitters around the outlook for artificial intelligence after Nscale Plc’s decision to pause construction on a crucial data center project that will support Anthropic PBC.",
-      "source": "Bloomberg Markets",
-      "publishedAt": "2026-12-10T08:06:57.000Z"
-    },
-    {
-      "title": "欧州で卸電力価格の急騰頻発、9999ユーロの異常値も 再エネ減り逼迫 - 日本経済新聞",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1malpTRDRMYklnM2lfNE93U0UtZ185SkRZT2R2b3pqR2ZEai1MRGxHRVRPNktPWTRUNFB2RkVxcXI5dFBDM00tM2hITEsxRmg2Sm9KczA3NXZDZkVtUGVwMXVmeUtqV0ZsUXduTQ?oc=5",
-      "summary": "欧州で卸電力価格の急騰頻発、9999ユーロの異常値も 再エネ減り逼迫 日本経済新聞",
-      "source": "日本経済新聞（Google ニュース経由）",
-      "publishedAt": "2026-12-10T02:42:21.000Z"
-    },
-    {
-      "title": "Stocks Fall as Nscale Highlights AI Funding Strain: Markets Wrap",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-09/stock-market-today-dow-s-p-live-updates",
-      "summary": "US stock futures fell, with technology shares leading losses after a pause in a high-stakes data center project brought strains in artificial intelligence financing to the fore.",
-      "source": "Bloomberg Markets",
-      "publishedAt": "2026-12-09T23:05:36.000Z"
+      "title": "Texas power demand could triple over next 8 years on data center boom, grid operator says - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPaUsza3l1QUpEY0VCYnpDSXcyTzVGOTg1UmNsem5SXzhPUFdRenpGZUZiUlBQMGxUbGxVdDFWVEFmN3I4M0dDZ2pjNjk5T01idzlQaDVxcGw4MlNUREJsbURTTldGNlp6eWp5cUM0TEhNbjN0dUVYSUVUeUdJRTNCVUladGpZWTV0dFRyNVBKWkhtaUpOOTFJU3hsZmk2UWlPT2s2U2hxaGFXRkh6?oc=5",
+      "summary": "Texas power demand could triple over next 8 years on data center boom, grid operator says Reuters",
+      "source": "Reuters（Google ニュース経由）",
+      "publishedAt": "2026-12-11T04:17:37.000Z"
     }
   ]
 }
