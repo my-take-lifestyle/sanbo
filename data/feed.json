@@ -1,20 +1,15 @@
 {
-  "generatedAt": "2026-12-11T10:47:08.030Z",
+  "generatedAt": "2026-12-12T10:53:20.685Z",
   "sourceCount": 3,
   "keywordCount": 11,
-  "errors": [
-    {
-      "source": "日本経済新聞（Google ニュース経由）",
-      "message": "HTTP 429"
-    }
-  ],
+  "errors": [],
   "items": [
     {
-      "title": "Texas power demand could triple over next 8 years on data center boom, grid operator says - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPaUsza3l1QUpEY0VCYnpDSXcyTzVGOTg1UmNsem5SXzhPUFdRenpGZUZiUlBQMGxUbGxVdDFWVEFmN3I4M0dDZ2pjNjk5T01idzlQaDVxcGw4MlNUREJsbURTTldGNlp6eWp5cUM0TEhNbjN0dUVYSUVUeUdJRTNCVUladGpZWTV0dFRyNVBKWkhtaUpOOTFJU3hsZmk2UWlPT2s2U2hxaGFXRkh6?oc=5",
-      "summary": "Texas power demand could triple over next 8 years on data center boom, grid operator says Reuters",
-      "source": "Reuters（Google ニュース経由）",
-      "publishedAt": "2026-12-11T04:17:37.000Z"
+      "title": "米AIデータセンターに選別の波 巨大集積地、7割が「顧客決まらず」 - 日本経済新聞",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE13bmpNMkV3dEdscWh4b2REVjBDNlJXWXBmZWFJUTdCbC1pcDAyWVA2TVNYVXIzS1plc2V6Q0RXR19ub1puc0ZPdGRDLXdJbnpCM25qVHY4TGdNMEdSbmdfT3gza0ZOT0xrSFJBMw?oc=5",
+      "summary": "米AIデータセンターに選別の波 巨大集積地、7割が「顧客決まらず」 日本経済新聞",
+      "source": "日本経済新聞（Google ニュース経由）",
+      "publishedAt": "2026-12-11T20:56:20.000Z"
     }
   ]
 }
