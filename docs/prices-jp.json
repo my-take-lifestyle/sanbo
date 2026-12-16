@@ -1,42 +1,42 @@
 {
-  "asOf": "2026-12-15",
+  "asOf": "2026-12-16",
   "source": "yahoo-unofficial",
-  "generatedAt": "2026-12-15T03:43:06.743Z",
+  "generatedAt": "2026-12-16T02:58:18.141Z",
   "prices": {
     "1306": {
-      "close": 398.9,
+      "close": 392.9,
       "currency": "JPY",
-      "asOf": "2026-12-15"
+      "asOf": "2026-12-16"
     },
     "3350": {
-      "close": 125,
+      "close": 122,
       "currency": "JPY",
-      "asOf": "2026-12-15"
+      "asOf": "2026-12-16"
     },
     "5802": {
-      "close": 1410.5,
+      "close": 1417.5,
       "currency": "JPY",
-      "asOf": "2026-12-15"
+      "asOf": "2026-12-16"
     },
     "6273": {
-      "close": 62120,
+      "close": 62380,
       "currency": "JPY",
-      "asOf": "2026-12-15"
+      "asOf": "2026-12-16"
     },
     "6954": {
-      "close": 5482,
+      "close": 5400,
       "currency": "JPY",
-      "asOf": "2026-12-15"
+      "asOf": "2026-12-16"
     },
     "8750": {
-      "close": 1683,
+      "close": 1663,
       "currency": "JPY",
-      "asOf": "2026-12-15"
+      "asOf": "2026-12-16"
     },
     "9697": {
-      "close": 4592,
+      "close": 4366,
       "currency": "JPY",
-      "asOf": "2026-12-15"
+      "asOf": "2026-12-16"
     }
   }
 }
