@@ -1,43 +1,36 @@
 {
-  "generatedAt": "2026-12-22T02:33:49.226Z",
+  "generatedAt": "2026-12-23T01:04:01.537Z",
   "sourceCount": 3,
   "keywordCount": 11,
   "errors": [],
   "items": [
     {
-      "title": "日経平均株価が反落 半導体関連株に売り先行 - 日本経済新聞",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5GWTZTLWcyRU16aENkNzdOUWpOLTZrN0QyNmM5NWhjSDAxdVFiaWp5bUg0TmQxYktCT05QTnpJalpicFFrRDgzY2xwUGItY2ZCanN2VDRUamxlcHdvUmhZTEhYNUI2WHltb2p1LQ?oc=5",
-      "summary": "日経平均株価が反落 半導体関連株に売り先行 日本経済新聞",
+      "title": "米半導体規制の裏で新リスク AI進化が揺さぶるNVIDIAツルハシ方程式 - 日本経済新聞",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9WSzM0NVJKQXA2NzNWV1BEeHdwU2RSYXl5VkV3dTlRcWUzMUctaXphY1o0NnZPLUN6QTZnb1JtVHRCT19OTlVJR3dvN01GY3NGVU9ubEhfNWZ5RThLSzJDZ0YzMlBCdVJZRXk1dA?oc=5",
+      "summary": "米半導体規制の裏で新リスク AI進化が揺さぶるNVIDIAツルハシ方程式 日本経済新聞",
       "source": "日本経済新聞（Google ニュース経由）",
-      "publishedAt": "2026-12-22T00:07:19.000Z"
+      "publishedAt": "2026-12-23T00:32:15.000Z"
     },
     {
-      "title": "米のAI半導体輸出規制が成立の公算、下院可決 東京エレクやニコンに影 - 日本経済新聞",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1FU1hLWlZCeERac2RVT1MwWENmYnpHa05aNE5YaTMzeGQ0TWo4bjdBTUFtLTZCRTlqUjcyMmhCVUJjWi11bWRIQkEyaU9UakZfNjBXcFBQZ2Y3cG5IN2RwMDJFZHB0dnFjUmlkcw?oc=5",
-      "summary": "米のAI半導体輸出規制が成立の公算、下院可決 東京エレクやニコンに影 日本経済新聞",
+      "title": "NYダウ、小幅反落し18ドル安 半導体・AI関連の下落が重荷 - 日本経済新聞",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8tRUl0ckQtNEYzQXcxcXFmUkg5cUkzelA2ZUdCVUxOelNwQ0wwUzYtM2g3MHN1UWNNT1pybG9ObDdZaXRJUVhxTURSREU5dWdwNUx1aTBfdHJReEJBMkM4LW9MZUt3Q2x1QUlPdg?oc=5",
+      "summary": "NYダウ、小幅反落し18ドル安 半導体・AI関連の下落が重荷 日本経済新聞",
       "source": "日本経済新聞（Google ニュース経由）",
-      "publishedAt": "2026-12-21T21:18:17.000Z"
+      "publishedAt": "2026-12-22T21:20:08.000Z"
     },
     {
-      "title": "高効率AIでアルファベット株一時5%高 半導体装置は輸出規制で下落 - 日本経済新聞",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE90U0xjUE9VVGNNb05XTGY3T2lKRWRYam9nRmt4SzR1MTlBdElCRHlwQ1dhODEwUk05MzhnaG1RbTVLVXR1ek1WVEd2UHJ0MTNRYWlvVDNmNkMzOGd2a0VlQ3JWZVlfQ0JsOG00dA?oc=5",
-      "summary": "高効率AIでアルファベット株一時5%高 半導体装置は輸出規制で下落 日本経済新聞",
+      "title": "米レアアース関連株が軒並み高 半導体輸出規制で中国が対抗措置の思惑 - 日本経済新聞",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1qT0V2X2NaeVByNjVrb2ZhYnlxVjcySldiUHU2LVpHdzNMcDlVZHZ1cTdmWUNhWDFnNU00RC1mTS1kWTI3WkYxYTJnV3dzMlFzOEdETU9qTnM3R01peV83eWpTUUsyRjE5SUlKaA?oc=5",
+      "summary": "米レアアース関連株が軒並み高 半導体輸出規制で中国が対抗措置の思惑 日本経済新聞",
       "source": "日本経済新聞（Google ニュース経由）",
-      "publishedAt": "2026-12-21T20:14:09.000Z"
+      "publishedAt": "2026-12-22T18:32:41.000Z"
     },
     {
-      "title": "米データセンター計画、4割が「規制州」に 建設に急ブレーキの懸念 - 日本経済新聞",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBKWjR0bWUwNWVMZU9fWlpnT0I4RGVWVldJTjdBN0hqNms3WTRfY2trdU9vb2Y0b084RFhzMjdLNDU3aXlDcmlZSHpPRnRfSVZtbWtUUEZpZHdWYmZzMUx5LXpHMTYzR3Y4TWZaTw?oc=5",
-      "summary": "米データセンター計画、4割が「規制州」に 建設に急ブレーキの懸念 日本経済新聞",
+      "title": "米国株、ダウ一進一退で始まる 半導体関連が軒並み下落 ディフェンシブ銘柄には買い - 日本経済新聞",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1MOVNPdE1HWEMtTGI3NWw4Um1oMmxlSTJHRkdBQ25Ldm9LNnRXV3ZsSXRlWl9LT0t1dGxTN2ltMzBHbjl5OEt5WHYtTnVZcnZoR1J4QjdBQV9oc1hfVHdETW5Fa2F6dFh2dzlDSQ?oc=5",
+      "summary": "米国株、ダウ一進一退で始まる 半導体関連が軒並み下落 ディフェンシブ銘柄には買い 日本経済新聞",
       "source": "日本経済新聞（Google ニュース経由）",
-      "publishedAt": "2026-12-21T17:58:52.000Z"
-    },
-    {
-      "title": "KOKUSAI ELECTRIC株が続落 米で先端半導体の輸出規制強化法案可決 - 日本経済新聞",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9oakFzZW9lN3J6STBmMEpYTWM3VE1CVnhmd1NWRTdWQlV2ckNlSHF6bklLMHgzUXpXa2JyTURjMHBWNmxrNnd1bjljR0xxRnltb29URGxzTk9VYi1yOTZXVVlFdEgtLVdWNDlFZg?oc=5",
-      "summary": "KOKUSAI ELECTRIC株が続落 米で先端半導体の輸出規制強化法案可決 日本経済新聞",
-      "source": "日本経済新聞（Google ニュース経由）",
-      "publishedAt": "2026-12-21T04:43:05.000Z"
+      "publishedAt": "2026-12-22T14:53:36.000Z"
     }
   ]
 }
